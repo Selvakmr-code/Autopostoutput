@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "name": "Microsoft cloud sandbox",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "Copy_Production_250529",
+            "tenant": "2ea400fb-70c1-4404-9808-d627d36ce95b",
+            "startupObjectId": 22,
+            "startupObjectType": "Page",
+            "breakOnError": "None",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true
+        }
+    ]
+}
